@@ -103,6 +103,11 @@ const DEMOS = {
     b: { ...SEAT, torso: 194, a1: 335, a2: 125 },
     seat: true, cable: { top: true }, weight: 'hand', hl: ['arm', 'torso'],
   },
+  fixedlatpulldown: {
+    a: { ...SEAT, torso: 186, a1: 172, a2: 176 },
+    b: { ...SEAT, torso: 186, a1: 335, a2: 125 },
+    seat: true, weight: 'hand', hl: ['arm', 'torso'],
+  },
   verticalrow: {
     a: { ...SEAT, torso: 182, a1: 88, a2: 90 },
     b: { ...SEAT, torso: 182, a1: 272, a2: 88 },

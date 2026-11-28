@@ -87,6 +87,56 @@ export const EXERCISES = [
     ],
   },
   {
+    id: 'fixedlat',
+    names: ['Fixed Lat Pulldown', 'Latzug (Maschine)', 'Latzugmaschine', 'Fixed Latzug'],
+    demo: 'fixedlatpulldown',
+    muscles: 'Breiter Rückenmuskel, Bizeps, hintere Schulter',
+    setup: 'Sitz so einstellen, dass du die Griffe mit fast gestreckten Armen erreichst. Oberschenkelpolster fest auf die Beine.',
+    steps: [
+      'Griffe fassen, aufrecht sitzen und die Brust leicht rausdrücken.',
+      'Zuerst die Schulterblätter nach unten ziehen, dann die Griffe nach unten ziehen.',
+      'Die Ellbogen nach unten zur Hüfte führen, bis die Griffe etwa auf Kinn- bis Brusthöhe sind.',
+      'Langsam hochlassen, bis die Arme fast gestreckt sind und du den Rücken dehnst.',
+    ],
+    tips: [
+      'Die Maschine führt die Bahn, also nicht mit dem Oberkörper nach hinten schwingen.',
+      'Unten kurz halten und den Rücken bewusst anspannen.',
+      'Du kannst auch einarmig ziehen, wenn eine Seite schwächer ist.',
+    ],
+  },
+  {
+    id: 'fixedlatnarrow',
+    names: ['Fixed Lat Pulldown (enger Griff)', 'Latzug Maschine eng', 'Fixed Lat Pulldown eng'],
+    demo: 'fixedlatpulldown',
+    muscles: 'Breiter Rückenmuskel (unten), Bizeps',
+    setup: 'Sitz und Oberschenkelpolster wie beim normalen Fixed Lat Pulldown einstellen. Die engen bzw. neutralen Griffe nehmen (Handflächen zeigen zueinander).',
+    steps: [
+      'Enge Griffe fassen und aufrecht sitzen.',
+      'Die Griffe nach unten ziehen, die Ellbogen laufen nah am Körper nach unten.',
+      'Unten kurz die Schulterblätter zusammendrücken, dann langsam wieder hoch.',
+    ],
+    tips: [
+      'Nicht mit dem Oberkörper schaukeln, die Brust bleibt oben.',
+      'Oben die Arme fast ganz strecken, damit der Rücken richtig gedehnt wird.',
+    ],
+  },
+  {
+    id: 'verticalrownarrow',
+    names: ['Vertical Row (enger Griff)', 'Vertical Row eng', 'Rudermaschine eng'],
+    demo: 'verticalrow',
+    muscles: 'Breiter Rückenmuskel, mittlerer Rücken, Bizeps',
+    setup: 'Brustpolster so einstellen, dass du aufrecht sitzt. Die engen, senkrechten Griffe nehmen (Handflächen zeigen zueinander).',
+    steps: [
+      'Brust fest ans Polster, Griffe fassen und Schultern tief halten.',
+      'Die Ellbogen eng am Körper nach hinten Richtung Hüfte ziehen.',
+      'Schulterblätter zusammendrücken, eine Sekunde halten, dann langsam zurück.',
+    ],
+    tips: [
+      'Die Brust bleibt am Polster, nicht nach hinten kippen.',
+      'Mit dem engen Griff arbeitet mehr der Lat, mit dem breiten Griff (Pull A) mehr der obere Rücken.',
+    ],
+  },
+  {
     id: 'verticalrow',
     names: ['Vertical Row', 'Rudern (Maschine)', 'Rudermaschine', 'Rudern'],
     demo: 'verticalrow',
