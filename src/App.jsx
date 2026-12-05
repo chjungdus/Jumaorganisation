@@ -11,15 +11,17 @@ import Tagesbuch from './components/Tagesbuch'
 import Rezepte from './components/Rezepte'
 import Essensplan from './components/Essensplan'
 import Erinnerungen from './components/Erinnerungen'
+import Protokoll from './components/Protokoll'
 import {
   Home, Calendar, CheckSquare, Dumbbell, MoreHorizontal,
-  Clock, FileText, Utensils, BookOpen, ChefHat, Bell, Apple,
+  Clock, FileText, Utensils, BookOpen, ChefHat, Bell, Apple, Sparkles,
 } from 'lucide-react'
 
 const MAIN_TABS = [
   { id: 'dashboard',  label: 'Start',    Icon: Home,        Component: Dashboard },
   { id: 'kalender',   label: 'Kalender', Icon: Calendar,    Component: Kalender },
   { id: 'todos',      label: 'To-Do',    Icon: CheckSquare, Component: TodoListe },
+  { id: 'protokoll',  label: 'Protokoll', Icon: Sparkles,   Component: Protokoll },
   { id: 'training',   label: 'Training', Icon: Dumbbell,    Component: Trainingsplan },
 ]
 
