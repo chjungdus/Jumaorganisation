@@ -526,7 +526,38 @@ const IMAGES = {
   legextension: 'legextension', adductor: 'adductor', calfstanding: 'calfstanding', calfpress: 'calfpress',
   calfseated: 'calfseated', crunchmachine: 'crunchmachine',
 }
-EXERCISES.forEach(ex => { if (IMAGES[ex.id]) ex.image = `/uebungen/${IMAGES[ex.id]}.webp` })
+// Bewegungspfeile und pulsierende Muskeln auf den Bildern, Koordinaten in % des (quadratischen) Bildes.
+// arrows: SVG-Pfade in Richtung der Arbeitsphase · glow: [x, y, Radius] auf dem roten Muskel
+export const MOTION = {
+  chestpress: { arrows: ['M52 22 L74 22'], glow: [[42, 36, 6]] },
+  shoulderpress: { arrows: ['M33 36 L33 9'], glow: [[42, 33, 4.5], [62, 30, 4.5]] },
+  butterfly: { arrows: ['M9 31 Q16 46 35 44'], glow: [[51, 35, 6]] },
+  lateralraise: { arrows: ['M38 50 Q22 47 14 29', 'M62 50 Q78 47 86 29'], glow: [[36, 23, 4.5], [65, 23, 4.5]] },
+  triceps: { arrows: ['M48 37 L48 57'], glow: [[34, 36, 5]] },
+  inclinepress: { arrows: ['M60 35 L75 20'], glow: [[46, 35, 5]] },
+  lateralraisecable: { arrows: ['M31 48 Q15 45 12 27'], glow: [[45, 26, 5]] },
+  overheadtriceps: { arrows: ['M63 25 L63 6'], glow: [[38, 25, 4.5], [53, 28, 4.5]] },
+  crunchmachine: { arrows: ['M23 31 Q15 46 26 59'], glow: [[49, 56, 5]] },
+  fixedlat: { arrows: ['M23 15 L23 37', 'M77 15 L77 37'], glow: [[37, 42, 6], [50, 44, 5]] },
+  verticalrow: { arrows: ['M79 49 L58 49'], glow: [[38, 40, 7]] },
+  reversebutterfly: { arrows: ['M34 45 Q24 45 11 37', 'M73 45 Q83 45 95 37'], glow: [[33, 29, 4.5], [55, 28, 4.5]] },
+  biceps: { arrows: ['M23 45 Q17 32 24 18', 'M77 45 Q83 32 76 18'], glow: [[43, 30, 4], [61, 30, 4]] },
+  hammer: { arrows: ['M25 47 Q19 36 26 22', 'M71 47 Q77 36 70 22'], glow: [[42, 33, 4], [60, 30, 4]] },
+  reversecurl: { arrows: ['M29 53 Q24 41 31 28'], glow: [[42, 35, 4], [60, 35, 4]] },
+  legpress: { arrows: ['M67 57 L86 40'], glow: [[45, 45, 6]] },
+  legcurl: { arrows: ['M81 65 Q79 81 63 85'], glow: [[54, 58, 5]] },
+  legextension: { arrows: ['M73 83 Q88 81 93 64'], glow: [[52, 50, 6]] },
+  adductor: { arrows: ['M20 56 L34 56', 'M80 56 L66 56'], glow: [[40, 55, 5], [60, 55, 5]] },
+  calfstanding: { arrows: ['M33 89 L33 73'], glow: [[44, 65, 5]] },
+  calfpress: { arrows: ['M31 59 L17 50'], glow: [[46, 46, 4]] },
+  calfseated: { arrows: ['M29 91 L29 77'], glow: [[49, 66, 5]] },
+}
+
+EXERCISES.forEach(ex => {
+  if (!IMAGES[ex.id]) return
+  ex.image = `/uebungen/${IMAGES[ex.id]}.webp`
+  ex.motion = MOTION[IMAGES[ex.id]]
+})
 
 const NAME_MAP = new Map()
 EXERCISES.forEach(ex => ex.names.forEach(n => NAME_MAP.set(n.trim().toLowerCase(), ex)))
