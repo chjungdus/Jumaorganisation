@@ -26,7 +26,7 @@ const EINHEITEN = {
       { name: 'Schrägdrücken (Maschine)', sets: 3, reps: '8–12' },
       { name: 'Schulterdrücken (Maschine)', sets: 3, reps: '10–12' },
       { name: 'Seitheben am Kabel', sets: 4, reps: '12–20' },
-      { name: 'Trizepsdrücken', sets: 3, reps: '10–15' },
+      { name: 'Überkopf-Trizepsdrücken am Kabel', sets: 3, reps: '10–15' },
     ],
   },
   pullA: {

@@ -298,6 +298,23 @@ export const EXERCISES = [
     ],
   },
   {
+    id: 'overheadtriceps',
+    names: ['Überkopf-Trizepsdrücken am Kabel', 'Überkopf-Trizepsdrücken', 'Overhead Trizeps', 'Overhead Triceps Extension', 'French Press am Kabel'],
+    demo: 'overheadtriceps',
+    muscles: 'Trizeps, besonders der lange Kopf',
+    setup: 'Seil am Kabelzug etwa auf Brust- bis Hüfthöhe einhängen. Mit dem Rücken zum Kabel stellen, das Seil über den Kopf nehmen, ein Fuß steht einen Schritt vor dem anderen. Oberkörper leicht nach vorn lehnen.',
+    steps: [
+      'Die Oberarme zeigen schräg nach oben, die Hände sind hinter dem Kopf und die Ellbogen stark gebeugt. Du spürst eine Dehnung hinten am Oberarm.',
+      'Die Arme nach vorn oben durchstrecken, bis sie gerade sind.',
+      'Oben kurz anspannen und langsam wieder zurück in die Dehnung hinter dem Kopf.',
+    ],
+    tips: [
+      'Die Oberarme bleiben ruhig neben dem Kopf, nur der Unterarm bewegt sich.',
+      'Die Ellbogen nicht weit nach außen gehen lassen.',
+      'Die Dehnung hinter dem Kopf ist der wichtigste Teil, sie nicht abkürzen.',
+    ],
+  },
+  {
     id: 'reversecurl',
     names: ['Reverse Curls', 'Reverse Curl'],
     demo: 'curl',

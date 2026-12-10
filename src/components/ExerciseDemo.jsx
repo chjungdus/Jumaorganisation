@@ -73,6 +73,11 @@ const DEMOS = {
     b: { ...STAND, torso: 172, a1: 8, a2: 6 },
     cable: { top: true }, weight: 'hand', hl: ['arm'],
   },
+  overheadtriceps: {
+    a: { hip: [100, 84], torso: 164, a1: 152, a2: 305, feet: { front: [120, GROUND], back: [82, GROUND] } },
+    b: { hip: [100, 84], torso: 164, a1: 152, a2: 152, feet: { front: [120, GROUND], back: [82, GROUND] } },
+    cable: { rel: [-48, 44] }, weight: 'hand', hl: ['arm'],
+  },
   shoulderpress: {
     a: { ...SEAT, torso: 182, a1: 15, a2: 172 },
     b: { ...SEAT, torso: 182, a1: 182, a2: 180 },
