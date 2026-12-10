@@ -220,7 +220,7 @@ export const EXERCISES = [
   {
     id: 'lateralraisecable',
     names: ['Seitheben am Kabel', 'Seitheben Kabel'],
-    demo: 'lateralraise',
+    demo: 'lateralraisecable',
     muscles: 'Seitliche Schulter',
     setup: 'Kabel ganz unten einhängen und seitlich zum Kabel stehen. Mit der entfernten Hand den Griff fassen.',
     steps: [
@@ -268,7 +268,7 @@ export const EXERCISES = [
   {
     id: 'hammer',
     names: ['Hammercurls', 'Hammer Curls', 'Hammercurl'],
-    demo: 'curl',
+    demo: 'hammer',
     muscles: 'Bizeps, Oberarmmuskel, Unterarm',
     setup: 'Aufrecht stehen, Hanteln so halten, dass die Handflächen zueinander zeigen (wie beim Halten eines Hammers).',
     steps: [
@@ -317,7 +317,7 @@ export const EXERCISES = [
   {
     id: 'reversecurl',
     names: ['Reverse Curls', 'Reverse Curl'],
-    demo: 'curl',
+    demo: 'reversecurl',
     muscles: 'Unterarm, Oberarmmuskel',
     setup: 'Stange oder SZ-Stange mit Obergriff fassen (Handrücken zeigen nach oben). Aufrecht stehen, Ellbogen am Körper.',
     steps: [
@@ -483,19 +483,19 @@ export const EXERCISES = [
   },
   {
     id: 'crunchmachine',
-    names: ['Crunch-Maschine', 'Bauchmaschine', 'Crunch Maschine', 'Ab Crunch', 'Crunches am Kabel', 'Kabelcrunch'],
-    demo: 'crunchmachine',
-    muscles: 'Gerader Bauchmuskel',
-    setup: 'Sitz so einstellen, dass die Griffe bzw. Polster auf Höhe der Schultern oder der oberen Brust sind. Füße unter die Fußpolster.',
+    names: ['Crunches am Kabel (kniend)', 'Crunches am Kabel', 'Kabelcrunch', 'Crunch-Maschine', 'Bauchmaschine', 'Crunch Maschine', 'Ab Crunch'],
+    demo: 'cablecrunch',
+    muscles: 'Gerader Bauchmuskel (Sixpack)',
+    setup: 'Seil oben am Kabelzug einhängen. Vor dem Kabelzug hinknien (Matte unter die Knie), das Seil mit beiden Händen greifen und die Hände neben den Kopf nehmen.',
     steps: [
-      'Griffe fassen, Bauch anspannen, ausatmen.',
-      'Den Oberkörper nach vorn unten einrollen, als würdest du die Rippen Richtung Becken ziehen.',
-      'Unten kurz anspannen und langsam wieder aufrichten, bis du den Bauch leicht gedehnt spürst.',
+      'Hüfte bleibt ruhig über den Knien, Bauch anspannen.',
+      'Den Oberkörper nach vorn unten einrollen, als würdest du die Rippen Richtung Becken ziehen. Die Ellbogen gehen Richtung Knie.',
+      'Unten kurz anspannen und ausatmen, dann langsam wieder aufrichten, bis du den Bauch leicht gedehnt spürst.',
     ],
     tips: [
-      'Die Bewegung kommt aus dem Bauch, nicht aus den Armen. Die Arme halten nur fest.',
       'Rücken rund machen ist hier richtig, nicht gerade bleiben.',
-      'Wie bei allen Übungen: Gewicht steigern, sobald 15 Wiederholungen sauber gehen.',
+      'Nicht mit den Armen ziehen und nicht mit der Hüfte nach hinten setzen, die Bewegung kommt aus dem Bauch.',
+      'Falls ihr eine Crunch-Maschine habt, geht die genauso. Wichtig ist nur, das Gewicht zu steigern.',
     ],
   },
   {
@@ -515,6 +515,18 @@ export const EXERCISES = [
     ],
   },
 ]
+
+// KI-Bilder (public/uebungen): pro Übung ein Bild, Varianten nutzen das Bild der Grundübung
+const IMAGES = {
+  chestpress: 'chestpress', inclinepress: 'inclinepress', butterfly: 'butterfly',
+  fixedlat: 'fixedlat', fixedlatnarrow: 'fixedlat', verticalrow: 'verticalrow', verticalrownarrow: 'verticalrow',
+  shoulderpress: 'shoulderpress', lateralraise: 'lateralraise', lateralraisecable: 'lateralraisecable',
+  reversebutterfly: 'reversebutterfly', biceps: 'biceps', hammer: 'hammer', triceps: 'triceps',
+  overheadtriceps: 'overheadtriceps', reversecurl: 'reversecurl', legpress: 'legpress', legcurl: 'legcurl',
+  legextension: 'legextension', adductor: 'adductor', calfstanding: 'calfstanding', calfpress: 'calfpress',
+  calfseated: 'calfseated', crunchmachine: 'crunchmachine',
+}
+EXERCISES.forEach(ex => { if (IMAGES[ex.id]) ex.image = `/uebungen/${IMAGES[ex.id]}.webp` })
 
 const NAME_MAP = new Map()
 EXERCISES.forEach(ex => ex.names.forEach(n => NAME_MAP.set(n.trim().toLowerCase(), ex)))

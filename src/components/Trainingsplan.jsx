@@ -27,7 +27,7 @@ const EINHEITEN = {
       { name: 'Schulterdrücken (Maschine)', sets: 3, reps: '10–12' },
       { name: 'Seitheben am Kabel', sets: 4, reps: '12–20' },
       { name: 'Überkopf-Trizepsdrücken am Kabel', sets: 3, reps: '10–15' },
-      { name: 'Crunch-Maschine', sets: 4, reps: '10–15' },
+      { name: 'Crunches am Kabel (kniend)', sets: 4, reps: '10–15' },
     ],
   },
   pullA: {
@@ -69,7 +69,7 @@ const EINHEITEN = {
       { name: 'Beinstrecker', sets: 2, reps: '12–15' },
       { name: 'Wadenheben stehend', sets: 2, reps: '10–15' },
       { name: 'Wadenheben sitzend (Multipresse oder Kurzhantel)', sets: 3, reps: '12–20' },
-      { name: 'Crunch-Maschine', sets: 4, reps: '10–15' },
+      { name: 'Crunches am Kabel (kniend)', sets: 4, reps: '10–15' },
     ],
   },
 }
