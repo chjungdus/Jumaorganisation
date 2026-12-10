@@ -21,12 +21,13 @@ const EINHEITEN = {
     ],
   },
   pushB: {
-    name: 'Push B', emoji: '💪', fokus: 'Brust, Schultern, Trizeps',
+    name: 'Push B', emoji: '💪', fokus: 'Brust, Schultern, Trizeps, Bauch',
     exercises: [
       { name: 'Schrägdrücken (Maschine)', sets: 3, reps: '8–12' },
       { name: 'Schulterdrücken (Maschine)', sets: 3, reps: '10–12' },
       { name: 'Seitheben am Kabel', sets: 4, reps: '12–20' },
       { name: 'Überkopf-Trizepsdrücken am Kabel', sets: 3, reps: '10–15' },
+      { name: 'Crunch-Maschine', sets: 4, reps: '10–15' },
     ],
   },
   pullA: {
@@ -61,13 +62,14 @@ const EINHEITEN = {
     ],
   },
   legsB: {
-    name: 'Beine leichter', emoji: '🦵', fokus: 'Beine + Waden (vor dem Spiel)',
+    name: 'Beine leichter', emoji: '🦵', fokus: 'Beine + Waden + Bauch (vor dem Spiel)',
     exercises: [
       { name: 'Beinpresse', sets: 3, reps: '10–12' },
       { name: 'Leg Curl sitzend', sets: 3, reps: '10–12' },
       { name: 'Beinstrecker', sets: 2, reps: '12–15' },
       { name: 'Wadenheben stehend', sets: 2, reps: '10–15' },
       { name: 'Wadendrücken an der Beinpresse', sets: 2, reps: '12–20' },
+      { name: 'Crunch-Maschine', sets: 4, reps: '10–15' },
     ],
   },
 }

@@ -163,6 +163,11 @@ const DEMOS = {
     b: { ...SEAT, torso: 182, th: 109, foot: 37, a1: 30, a2: 100 },
     seat: true, weight: 'knee', hl: ['leg'],
   },
+  crunchmachine: {
+    a: { ...SEAT, torso: 186, a1: 30, a2: 165 },
+    b: { ...SEAT, torso: 150, a1: -6, a2: 129 },
+    seat: true, weight: 'hand', hl: ['torso'],
+  },
   crunch: {
     a: { hip: [110, 136], torso: 270, th: 135, sh: 15, a1: 95, a2: 95 },
     b: { hip: [110, 136], torso: 232, th: 135, sh: 15, a1: 120, a2: 125 },

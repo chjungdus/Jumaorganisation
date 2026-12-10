@@ -465,6 +465,23 @@ export const EXERCISES = [
     ],
   },
   {
+    id: 'crunchmachine',
+    names: ['Crunch-Maschine', 'Bauchmaschine', 'Crunch Maschine', 'Ab Crunch', 'Crunches am Kabel', 'Kabelcrunch'],
+    demo: 'crunchmachine',
+    muscles: 'Gerader Bauchmuskel',
+    setup: 'Sitz so einstellen, dass die Griffe bzw. Polster auf Höhe der Schultern oder der oberen Brust sind. Füße unter die Fußpolster.',
+    steps: [
+      'Griffe fassen, Bauch anspannen, ausatmen.',
+      'Den Oberkörper nach vorn unten einrollen, als würdest du die Rippen Richtung Becken ziehen.',
+      'Unten kurz anspannen und langsam wieder aufrichten, bis du den Bauch leicht gedehnt spürst.',
+    ],
+    tips: [
+      'Die Bewegung kommt aus dem Bauch, nicht aus den Armen. Die Arme halten nur fest.',
+      'Rücken rund machen ist hier richtig, nicht gerade bleiben.',
+      'Wie bei allen Übungen: Gewicht steigern, sobald 15 Wiederholungen sauber gehen.',
+    ],
+  },
+  {
     id: 'crunch',
     names: ['Crunches', 'Crunch', 'Bauch'],
     demo: 'crunch',
