@@ -449,7 +449,7 @@ export const EXERCISES = [
   },
   {
     id: 'calfpress',
-    names: ['Wadendrücken an der Beinpresse', 'Wadendrücken', 'Calf Press', 'Wadenheben sitzend'],
+    names: ['Wadendrücken an der Beinpresse', 'Wadendrücken', 'Calf Press'],
     demo: 'calfpress',
     muscles: 'Waden',
     setup: 'In die Beinpresse setzen und nur die Fußballen unten auf die Kante der Platte stellen, die Fersen hängen frei. Die Beine fast gestreckt, aber nicht ganz durchgedrückt. Die Sicherung bleibt eingerastet bzw. die Griffe zu.',
@@ -462,6 +462,23 @@ export const EXERCISES = [
       'Die Knie bewegen sich nicht, nur das Fußgelenk arbeitet.',
       'Mit den Füßen nicht von der Platte rutschen, lieber etwas weniger Gewicht.',
       'Nicht wippen, unten immer kurz halten.',
+    ],
+  },
+  {
+    id: 'calfseated',
+    names: ['Wadenheben sitzend (Multipresse oder Kurzhantel)', 'Wadenheben sitzend', 'Seated Calf Raise'],
+    demo: 'calfseated',
+    muscles: 'Tiefe Wadenmuskulatur (Soleus)',
+    setup: 'Auf eine Bank setzen, die Knie sind etwa 90° gebeugt. Die Fußballen stehen auf einer Hantelscheibe oder Stufe, die Fersen hängen frei. Gewicht auf die Knie: an der Multipresse die Stange (mit Polster oder Handtuch), sonst eine schwere Kurzhantel oder Hantelscheibe.',
+    steps: [
+      'Die Fersen ganz nach unten in die Dehnung senken und 1–2 Sekunden halten.',
+      'Die Fersen so hoch wie möglich heben, das Gewicht drückt dabei die Knie nach oben.',
+      'Oben kurz anspannen und langsam zurück in die Dehnung.',
+    ],
+    tips: [
+      'Das Knie bleibt gebeugt, nur so arbeitet vor allem der Soleus.',
+      'An der Multipresse die Sicherung benutzen und die Stange zum Schluss wieder einhängen.',
+      'Der Soleus mag viele Wiederholungen: lieber 15–20 saubere als wenige schwere.',
     ],
   },
   {

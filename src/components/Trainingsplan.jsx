@@ -68,7 +68,7 @@ const EINHEITEN = {
       { name: 'Leg Curl sitzend', sets: 3, reps: '10–12' },
       { name: 'Beinstrecker', sets: 2, reps: '12–15' },
       { name: 'Wadenheben stehend', sets: 2, reps: '10–15' },
-      { name: 'Wadendrücken an der Beinpresse', sets: 2, reps: '12–20' },
+      { name: 'Wadenheben sitzend (Multipresse oder Kurzhantel)', sets: 3, reps: '12–20' },
       { name: 'Crunch-Maschine', sets: 4, reps: '10–15' },
     ],
   },
