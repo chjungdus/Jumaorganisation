@@ -380,6 +380,23 @@ export const EXERCISES = [
     ],
   },
   {
+    id: 'adductor',
+    names: ['Adduktorenmaschine', 'Adduktoren', 'Adduktoren-Maschine', 'Hip Adduction', 'Beine zusammendrücken'],
+    demo: 'adductor',
+    muscles: 'Oberschenkel innen (Adduktoren)',
+    setup: 'Hinsetzen, Rücken an die Lehne, die Füße auf die Fußrasten. Die Polster liegen innen an den Knien. Den Startwinkel so einstellen, dass du innen eine leichte Dehnung spürst, aber keinen Schmerz.',
+    steps: [
+      'Griffe seitlich festhalten, Oberkörper bleibt ruhig an der Lehne.',
+      'Die Beine gleichmäßig zusammendrücken, bis die Polster fast aneinander sind.',
+      'Kurz halten und in 2–3 Sekunden langsam wieder öffnen, bis du die Dehnung innen spürst.',
+    ],
+    tips: [
+      'Das Gewicht nicht aufknallen oder zurückschnellen lassen.',
+      'Am Anfang leichter starten: Die Adduktoren sind direktes Training nicht gewohnt und bekommen schnell Muskelkater.',
+      'Wichtig für Fußballer: Kräftige Adduktoren schützen vor Leistenzerrungen.',
+    ],
+  },
+  {
     id: 'gobletsquat',
     names: ['Goblet Squats', 'Goblet Squat', 'Kniebeuge mit Kurzhantel'],
     demo: 'gobletsquat',

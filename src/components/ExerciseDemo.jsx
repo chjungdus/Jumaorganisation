@@ -169,6 +169,7 @@ const DEMOS = {
     seat: true, weight: 'hand', hl: ['arm'],
   },
   lateralraise: { front: true, hl: ['arm'] },
+  adductor: { front: 'adductor', hl: ['leg'] },
 }
 
 export const DEMO_IDS = Object.keys(DEMOS)
@@ -271,6 +272,43 @@ function FrontFigure({ t, ghost }) {
   )
 }
 
+// Adduktorenmaschine von vorn: sitzend, die Knie gehen von weit offen zusammen
+function AdductorFigure({ t, ghost }) {
+  const cx = 120, shY = 34, hipY = 86, seatY = 94
+  const spread = lerp(52, 13, t)
+  const leg = s => {
+    const hip = [cx + s * 10, hipY]
+    const knee = [cx + s * spread, seatY + 2]
+    const foot = [cx + s * (spread * 0.82 + 4), GROUND - 14]
+    return { hip, knee, foot }
+  }
+  const Lg = leg(-1), Rg = leg(1)
+  return (
+    <g className={ghost ? 'exd-ghost' : 'exd-fig'}>
+      <line className="exd-seg" x1={cx} y1={shY} x2={cx} y2={hipY} />
+      <line className="exd-seg" x1={cx - 22} y1={shY} x2={cx + 22} y2={shY} />
+      <line className="exd-seg" x1={cx - 10} y1={hipY} x2={cx + 10} y2={hipY} />
+      <circle className="exd-head" cx={cx} cy="18" r={L.head + 1} />
+      <polyline className="exd-seg" points={`${cx - 22},${shY} ${cx - 27},${shY + 25} ${cx - 25},${hipY + 2}`} />
+      <polyline className="exd-seg" points={`${cx + 22},${shY} ${cx + 27},${shY + 25} ${cx + 25},${hipY + 2}`} />
+      <polyline className="exd-seg hl" points={`${pt(Lg.hip)} ${pt(Lg.knee)} ${pt(Lg.foot)}`} />
+      <polyline className="exd-seg hl" points={`${pt(Rg.hip)} ${pt(Rg.knee)} ${pt(Rg.foot)}`} />
+      {!ghost && <circle className="exd-weight" cx={Lg.knee[0] + 6} cy={Lg.knee[1]} r="5" />}
+      {!ghost && <circle className="exd-weight" cx={Rg.knee[0] - 6} cy={Rg.knee[1]} r="5" />}
+    </g>
+  )
+}
+
+function AdductorSeat() {
+  const cx = 120, seatY = 94
+  return (
+    <g>
+      <line className="exd-equip" x1={cx - 34} y1={seatY} x2={cx + 34} y2={seatY} />
+      <line className="exd-equip thin" x1={cx} y1={seatY} x2={cx} y2={GROUND} />
+    </g>
+  )
+}
+
 const PERIOD = 3800
 function cycle(ph) {
   if (ph < 0.08) return 0
@@ -307,7 +345,13 @@ export default function ExerciseDemo({ demo, frame }) {
   return (
     <svg className="exd-svg" viewBox="0 -14 240 176" role="img" aria-label="Animierte Darstellung der Übung">
       <line className="exd-floor" x1="8" y1={GROUND + (d.mat ? 4 : 0)} x2="232" y2={GROUND + (d.mat ? 4 : 0)} />
-      {d.front ? (
+      {d.front === 'adductor' ? (
+        <>
+          <AdductorSeat />
+          <AdductorFigure t={1} ghost />
+          <AdductorFigure t={tt} />
+        </>
+      ) : d.front ? (
         <>
           <FrontFigure t={1} ghost />
           <FrontFigure t={tt} />
