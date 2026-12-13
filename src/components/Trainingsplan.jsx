@@ -43,11 +43,11 @@ const EINHEITEN = {
   pullB: {
     name: 'Pull B', emoji: '🏋️', fokus: 'Rücken, Bizeps, Unterarme',
     exercises: [
-      { name: 'Fixed Lat Pulldown (enger Griff)', sets: 3, reps: '8–12' },
-      { name: 'Kabelrudern (enger Griff)', sets: 3, reps: '8–12' },
-      { name: 'Reverse Butterfly', sets: 3, reps: '12–15' },
-      { name: 'Hammercurls', sets: 3, reps: '10–12' },
-      { name: 'Reverse Curls', sets: 4, reps: '12–20' },
+      { name: 'Fixed Lat Pulldown (enger Griff)', sets: 3, reps: '8–12', weight: '45', last: '12.12.: 45 kg · 9, 9, 9' },
+      { name: 'Kabelrudern (enger Griff)', sets: 3, reps: '8–12', weight: '25', last: '12.12.: 25 kg · 10, 10, 10' },
+      { name: 'Reverse Butterfly', sets: 3, reps: '12–15', weight: '15', last: '12.12.: 15 kg · 12, 12, 12' },
+      { name: 'Hammercurls', sets: 3, reps: '10–12', weight: '8', last: '12.12.: 10 kg · R8/L9, –, 5/5 → nächstes Mal 8 kg' },
+      { name: 'Reverse Curls', sets: 4, reps: '12–20', weight: '5', last: '12.12.: 5 kg · 18' },
     ],
   },
   legsA: {
@@ -156,9 +156,10 @@ function PlanExerciseRow({ ex }) {
     <div className="exd-line">
       <div className="workout-exercise-row exd-line-row">
         <span className="workout-ex-name">{ex.name}</span>
-        <span className="workout-ex-info">{ex.sets}×{ex.reps}</span>
+        <span className="workout-ex-info">{ex.sets}×{ex.reps}{ex.weight ? ` · ${ex.weight} kg` : ''}</span>
         <GuideButton open={open} onClick={toggle} />
       </div>
+      {ex.last && <div style={{ fontSize: 12, color: 'var(--text-muted)', marginTop: 2 }}>Zuletzt {ex.last}</div>}
       {open && <ExerciseGuide name={ex.name} />}
     </div>
   )
@@ -310,7 +311,7 @@ export default function Trainingsplan() {
   function applyVorlage(v) {
     setForm(f => ({
       ...f, name: v.name,
-      exercises: v.exercises.map(ex => ({ name: ex.name, sets: String(ex.sets), reps: String(ex.reps), weight: '' }))
+      exercises: v.exercises.map(ex => ({ name: ex.name, sets: String(ex.sets), reps: String(ex.reps), weight: ex.weight || '' }))
     }))
   }
 
