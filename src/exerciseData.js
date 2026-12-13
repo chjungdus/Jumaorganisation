@@ -154,7 +154,7 @@ export const EXERCISES = [
   },
   {
     id: 'cablerow',
-    names: ['Kabelrudern', 'Kabelrudern sitzend', 'Rudern am Kabel'],
+    names: ['Kabelrudern', 'Kabelrudern (enger Griff)', 'Kabelrudern sitzend', 'Rudern am Kabel'],
     demo: 'cablerow',
     muscles: 'Mittlerer Rücken, breiter Rückenmuskel, Bizeps',
     setup: 'Füße fest auf der Fußplatte, Knie leicht gebeugt. Rücken gerade und Brust raus.',

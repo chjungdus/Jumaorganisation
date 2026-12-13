@@ -34,7 +34,7 @@ const EINHEITEN = {
     name: 'Pull A', emoji: '🏋️', fokus: 'Rücken, Bizeps, Unterarme',
     exercises: [
       { name: 'Fixed Lat Pulldown', sets: 3, reps: '8–12' },
-      { name: 'Vertical Row', sets: 3, reps: '8–12' },
+      { name: 'Kabelrudern', sets: 3, reps: '8–12' },
       { name: 'Reverse Butterfly', sets: 3, reps: '12–15' },
       { name: 'Bizepscurls', sets: 3, reps: '8–12' },
       { name: 'Reverse Curls', sets: 4, reps: '12–20' },
@@ -44,7 +44,7 @@ const EINHEITEN = {
     name: 'Pull B', emoji: '🏋️', fokus: 'Rücken, Bizeps, Unterarme',
     exercises: [
       { name: 'Fixed Lat Pulldown (enger Griff)', sets: 3, reps: '8–12' },
-      { name: 'Vertical Row (enger Griff)', sets: 3, reps: '8–12' },
+      { name: 'Kabelrudern (enger Griff)', sets: 3, reps: '8–12' },
       { name: 'Reverse Butterfly', sets: 3, reps: '12–15' },
       { name: 'Hammercurls', sets: 3, reps: '10–12' },
       { name: 'Reverse Curls', sets: 4, reps: '12–20' },
