@@ -15,7 +15,7 @@ const EINHEITEN = {
     exercises: [
       { name: 'Chest Press', sets: 3, reps: '6–10' },
       { name: 'Schulterdrücken (Maschine)', sets: 3, reps: '8–10' },
-      { name: 'Butterfly', sets: 2, reps: '10–15' },
+      { name: 'Butterfly', sets: 3, reps: '10–15' },
       { name: 'Seitheben', sets: 4, reps: '12–20' },
       { name: 'Trizepsdrücken', sets: 3, reps: '10–15' },
     ],
