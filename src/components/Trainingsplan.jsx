@@ -53,7 +53,7 @@ const EINHEITEN = {
   legsA: {
     name: 'Beine schwer', emoji: '🦵', fokus: 'Beine + Waden',
     exercises: [
-      { name: 'Beinpresse', sets: 4, reps: '6–10' },
+      { name: 'Beinpresse', sets: 4, reps: '6–10', weight: '60', last: '15.12.: 60 kg · 9' },
       { name: 'Leg Curl sitzend', sets: 4, reps: '10–12' },
       { name: 'Beinstrecker', sets: 3, reps: '10–15' },
       { name: 'Adduktorenmaschine', sets: 3, reps: '12–15' },
