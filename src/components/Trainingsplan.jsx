@@ -33,7 +33,7 @@ const EINHEITEN = {
   pullA: {
     name: 'Pull A', emoji: '🏋️', fokus: 'Rücken, Bizeps, Unterarme',
     exercises: [
-      { name: 'Fixed Lat Pulldown', sets: 3, reps: '8–12' },
+      { name: 'Fixed Lat Pulldown', sets: 3, reps: '8–12', weight: '45', last: '17.12.: 45 kg · 11' },
       { name: 'Kabelrudern', sets: 3, reps: '8–12' },
       { name: 'Reverse Butterfly', sets: 3, reps: '12–15' },
       { name: 'Bizepscurls', sets: 3, reps: '8–12' },
