@@ -33,7 +33,7 @@ const EINHEITEN = {
   pullA: {
     name: 'Pull A', emoji: '🏋️', fokus: 'Rücken, Bizeps, Unterarme',
     exercises: [
-      { name: 'Fixed Lat Pulldown', sets: 3, reps: '8–12', weight: '45', last: '17.12.: 45 kg · 11' },
+      { name: 'Fixed Lat Pulldown', sets: 3, reps: '8–12' },
       { name: 'Kabelrudern', sets: 3, reps: '8–12' },
       { name: 'Reverse Butterfly', sets: 3, reps: '12–15' },
       { name: 'Bizepscurls', sets: 3, reps: '8–12' },
@@ -43,20 +43,20 @@ const EINHEITEN = {
   pullB: {
     name: 'Pull B', emoji: '🏋️', fokus: 'Rücken, Bizeps, Unterarme',
     exercises: [
-      { name: 'Fixed Lat Pulldown (enger Griff)', sets: 3, reps: '8–12', weight: '45', last: '12.12.: 45 kg · 9, 9, 9' },
-      { name: 'Kabelrudern (enger Griff)', sets: 3, reps: '8–12', weight: '25', last: '12.12.: 25 kg · 10, 10, 10' },
-      { name: 'Reverse Butterfly', sets: 3, reps: '12–15', weight: '15', last: '12.12.: 15 kg · 12, 12, 12' },
-      { name: 'Hammercurls', sets: 3, reps: '10–12', weight: '8', last: '12.12.: 10 kg · R8/L9, –, 5/5 → nächstes Mal 8 kg' },
-      { name: 'Reverse Curls', sets: 4, reps: '12–20', weight: '5', last: '12.12.: 5 kg · 18' },
+      { name: 'Fixed Lat Pulldown (enger Griff)', sets: 3, reps: '8–12' },
+      { name: 'Kabelrudern (enger Griff)', sets: 3, reps: '8–12' },
+      { name: 'Reverse Butterfly', sets: 3, reps: '12–15' },
+      { name: 'Hammercurls', sets: 3, reps: '10–12' },
+      { name: 'Reverse Curls', sets: 4, reps: '12–20' },
     ],
   },
   legsA: {
     name: 'Beine schwer', emoji: '🦵', fokus: 'Beine + Waden',
     exercises: [
-      { name: 'Beinpresse', sets: 4, reps: '6–10', weight: '60', last: '15.12.: 60 kg · 9' },
-      { name: 'Leg Curl sitzend', sets: 4, reps: '10–12', weight: '50', last: '15.12.: 50 kg · 10' },
-      { name: 'Beinstrecker', sets: 3, reps: '10–15', weight: '45', last: '15.12.: 45 kg · 8' },
-      { name: 'Adduktorenmaschine', sets: 3, reps: '12–15', weight: '41', last: '15.12.: 41 kg · 10' },
+      { name: 'Beinpresse', sets: 4, reps: '6–10' },
+      { name: 'Leg Curl sitzend', sets: 4, reps: '10–12' },
+      { name: 'Beinstrecker', sets: 3, reps: '10–15' },
+      { name: 'Adduktorenmaschine', sets: 3, reps: '12–15' },
       { name: 'Wadenheben stehend', sets: 4, reps: '8–12' },
       { name: 'Wadendrücken an der Beinpresse', sets: 4, reps: '10–15' },
     ],
@@ -72,6 +72,83 @@ const EINHEITEN = {
       { name: 'Crunches am Kabel (kniend)', sets: 4, reps: '10–15' },
     ],
   },
+}
+
+// ── Gewichte-Log ─────────────────────────────────────────────
+// Pro Übung, nicht pro Tag: ein Eintrag gilt automatisch für JEDEN Trainingstag,
+// an dem diese Übung vorkommt (z. B. Beinpresse bei „Beine schwer“ UND „Beine leichter“).
+// Zusätze in Klammern wie „(enger Griff)“ oder „(Maschine)“ werden beim Zuordnen ignoriert.
+// Erfasst wird immer der erste Satz. Neueste Einträge unten anhängen.
+const LOG = {
+  'Lat Pulldown': [
+    { datum: '2026-12-12', kg: 45, wdh: '9 · 9 · 9', variante: 'enger Griff' },
+    { datum: '2026-12-17', kg: 45, wdh: '11' },
+  ],
+  'Kabelrudern': [
+    { datum: '2026-12-12', kg: 25, wdh: '10 · 10 · 10', variante: 'enger Griff' },
+  ],
+  'Reverse Butterfly': [
+    { datum: '2026-12-12', kg: 15, wdh: '12 · 12 · 12' },
+  ],
+  'Hammercurls': [
+    { datum: '2026-12-12', kg: 10, wdh: 'R8/L9 · – · 5/5', hinweis: 'Nächstes Mal 8 kg' },
+  ],
+  'Reverse Curls': [
+    { datum: '2026-12-12', kg: 5, wdh: '18' },
+  ],
+  'Chest Press': [
+    { datum: '2026-12-14', kg: 35, wdh: '10' },
+  ],
+  'Schulterdrücken': [
+    { datum: '2026-12-14', kg: 25, wdh: '8' },
+  ],
+  'Butterfly': [
+    { datum: '2026-12-14', kg: 35, wdh: '9', hinweis: 'Nächstes Mal 30 kg' },
+  ],
+  'Bizepscurls': [
+    { datum: '2026-12-14', kg: 10 },
+  ],
+  'Beinpresse': [
+    { datum: '2026-12-15', kg: 60, wdh: '9' },
+  ],
+  'Leg Curl sitzend': [
+    { datum: '2026-12-15', kg: 50, wdh: '10' },
+  ],
+  'Beinstrecker': [
+    { datum: '2026-12-15', kg: 45, wdh: '8' },
+  ],
+  'Adduktorenmaschine': [
+    { datum: '2026-12-15', kg: 41, wdh: '10' },
+  ],
+}
+
+// „Fixed Lat Pulldown (enger Griff)“ → „lat pulldown“
+function basisName(name) {
+  return name.replace(/\([^)]*\)/g, '').replace(/^fixed\s+/i, '').replace(/\s+/g, ' ').trim().toLowerCase()
+}
+const LOG_INDEX = Object.fromEntries(
+  Object.entries(LOG).map(([name, eintraege]) => [basisName(name), [...eintraege].sort((a, b) => a.datum.localeCompare(b.datum))])
+)
+function logFuer(name) { return LOG_INDEX[basisName(name)] || [] }
+function letzterEintrag(name) { const l = logFuer(name); return l[l.length - 1] || null }
+
+function ersteWdh(e) { const n = parseInt(String(e?.wdh || '').replace(/^[^\d]*/, ''), 10); return Number.isFinite(n) ? n : null }
+function obergrenze(reps) { const m = String(reps).match(/(\d+)\s*$/); return m ? parseInt(m[1], 10) : null }
+function fmtKg(kg) { return String(kg).replace('.', ',') }
+function fmtKurz(datum) {
+  const d = new Date(datum + 'T00:00:00')
+  return d.toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'numeric' })
+}
+
+// Vergleich mit dem vorherigen Eintrag
+function trend(vorher, jetzt) {
+  if (!vorher || !jetzt) return null
+  const dKg = jetzt.kg - vorher.kg
+  if (dKg > 0) return { dir: 'up', text: `+${fmtKg(dKg)} kg` }
+  if (dKg < 0) return { dir: 'down', text: `${fmtKg(dKg)} kg` }
+  const a = ersteWdh(vorher), b = ersteWdh(jetzt)
+  if (a != null && b != null && b !== a) return b > a ? { dir: 'up', text: `+${b - a} Wdh.` } : { dir: 'down', text: `${b - a} Wdh.` }
+  return { dir: 'same', text: 'gehalten' }
 }
 
 // [Wochentag, Einheit, Zusatz] – das Spiel ist der Ruhetag, Montag und Mittwoch sind beinfrei
@@ -96,15 +173,13 @@ const WOCHEN = {
   ],
 }
 
+const WOCHENTAGE = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag']
+
 function buildWoche(spiel) {
   return WOCHEN[spiel].map(([tag, key, extra]) => {
-    if (!key) return { tag, emoji: '⚽', fokus: 'Spiel – kein Studio', exercises: [], rest: true }
+    if (!key) return { tag, emoji: '⚽', titel: 'Spieltag', fokus: 'Kein Studio – Erholung fürs Spiel', exercises: [], rest: true }
     const e = EINHEITEN[key]
-    return {
-      tag, emoji: e.emoji,
-      fokus: `${e.name} · ${e.fokus}${extra ? ` (+ ${extra})` : ''}`,
-      exercises: e.exercises,
-    }
+    return { tag, emoji: e.emoji, titel: e.name, fokus: e.fokus, extra, exercises: e.exercises }
   })
 }
 
@@ -152,14 +227,50 @@ function ExerciseInput({ exercises, onChange }) {
 
 function PlanExerciseRow({ ex }) {
   const [open, toggle] = useGuide()
+  const [verlauf, setVerlauf] = useState(false)
+  const eintraege = logFuer(ex.name)
+  const last = eintraege[eintraege.length - 1]
+  const t = trend(eintraege[eintraege.length - 2], last)
+  const oben = obergrenze(ex.reps)
+  const tipp = last?.hinweis || (last && oben && ersteWdh(last) >= oben ? 'Ziel erreicht – mehr Gewicht' : null)
+
   return (
-    <div className="exd-line">
-      <div className="workout-exercise-row exd-line-row">
-        <span className="workout-ex-name">{ex.name}</span>
-        <span className="workout-ex-info">{ex.sets}×{ex.reps}{ex.weight ? ` · ${ex.weight} kg` : ''}</span>
-        <GuideButton open={open} onClick={toggle} />
+    <div className="tp-ex">
+      <div className="tp-ex-main">
+        <div className="tp-ex-text">
+          <div className="tp-ex-name">{ex.name}</div>
+          <div className="tp-ex-target">{ex.sets} Sätze · {ex.reps} Wdh.</div>
+        </div>
+        {last ? (
+          <button type="button" className={`tp-weight${verlauf ? ' open' : ''}`} onClick={() => setVerlauf(v => !v)}
+            aria-expanded={verlauf} title="Verlauf anzeigen">
+            <span className="tp-weight-kg">{fmtKg(last.kg)}<small> kg</small></span>
+            {last.wdh && <span className="tp-weight-reps">× {String(last.wdh).split('·')[0].trim()}</span>}
+          </button>
+        ) : (
+          <span className="tp-weight tp-weight-empty">noch offen</span>
+        )}
       </div>
-      {ex.last && <div style={{ fontSize: 12, color: 'var(--text-muted)', marginTop: 2 }}>Zuletzt {ex.last}</div>}
+
+      <div className="tp-ex-meta">
+        {last && <span className="tp-date">{fmtKurz(last.datum)}{last.variante ? ` · ${last.variante}` : ''}</span>}
+        {t && <span className={`tp-trend tp-trend-${t.dir}`}>{t.dir === 'up' ? '▲' : t.dir === 'down' ? '▼' : '='} {t.text}</span>}
+        {tipp && <span className="tp-tipp">{tipp}</span>}
+        <span className="tp-guide"><GuideButton open={open} onClick={toggle} /></span>
+      </div>
+
+      {verlauf && eintraege.length > 0 && (
+        <div className="tp-hist">
+          {[...eintraege].reverse().map((e, i) => (
+            <div key={i} className="tp-hist-row">
+              <span className="tp-hist-date">{fmtKurz(e.datum)}</span>
+              <span className="tp-hist-val">{fmtKg(e.kg)} kg{e.wdh ? ` × ${e.wdh}` : ''}</span>
+              {e.variante && <span className="tp-hist-var">{e.variante}</span>}
+            </div>
+          ))}
+        </div>
+      )}
+
       {open && <ExerciseGuide name={ex.name} />}
     </div>
   )
@@ -311,7 +422,7 @@ export default function Trainingsplan() {
   function applyVorlage(v) {
     setForm(f => ({
       ...f, name: v.name,
-      exercises: v.exercises.map(ex => ({ name: ex.name, sets: String(ex.sets), reps: String(ex.reps), weight: ex.weight || '' }))
+      exercises: v.exercises.map(ex => ({ name: ex.name, sets: String(ex.sets), reps: String(ex.reps), weight: letzterEintrag(ex.name) ? String(letzterEintrag(ex.name).kg) : '' }))
     }))
   }
 
@@ -393,22 +504,34 @@ export default function Trainingsplan() {
             <button className={`view-toggle-btn ${spiel === 'sonntag' ? 'active' : ''}`} onClick={() => setSpiel('sonntag')}>⚽ Spiel Sonntag</button>
             <button className={`view-toggle-btn ${spiel === 'samstag' ? 'active' : ''}`} onClick={() => setSpiel('samstag')}>⚽ Spiel Samstag</button>
           </div>
-          {wochenplan.map(({ tag, emoji, fokus, exercises, rest }) => (
-            <div key={tag} className={`card workout-card${rest ? ' workout-done' : ''}`}>
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: rest ? 0 : 10 }}>
-                <div>
-                  <span style={{ fontWeight: 700, fontSize: 15 }}>{emoji} {tag}</span>
-                  <span style={{ marginLeft: 8, fontSize: 13, color: 'var(--text-secondary)' }}>{fokus}</span>
+          {wochenplan.map(({ tag, emoji, titel, fokus, extra, exercises, rest }) => {
+            const heute = tag === WOCHENTAGE[new Date().getDay()]
+            const mitGewicht = exercises.filter(ex => letzterEintrag(ex.name)).length
+            return (
+              <div key={tag} className={`card workout-card tp-day${rest ? ' tp-day-rest' : ''}${heute ? ' tp-day-today' : ''}`}>
+                <div className="tp-day-head">
+                  <div className="tp-day-left">
+                    <span className="tp-day-emoji">{emoji}</span>
+                    <div>
+                      <div className="tp-day-tag">{tag}{heute && <span className="tp-today-badge">Heute</span>}</div>
+                      <div className="tp-day-titel">{titel}{extra && <span className="tp-extra">+ {extra}</span>}</div>
+                      <div className="tp-day-fokus">{fokus}</div>
+                    </div>
+                  </div>
+                  {!rest && (
+                    <div className="tp-day-count" title="Übungen mit eingetragenem Gewicht">
+                      <span>{mitGewicht}</span>/{exercises.length}
+                    </div>
+                  )}
                 </div>
-                {!rest && <span style={{ fontSize: 12, color: 'var(--text-muted)' }}>{exercises.length} Übungen</span>}
+                {!rest && (
+                  <div className="tp-ex-list">
+                    {exercises.map((ex, i) => <PlanExerciseRow key={i} ex={ex} />)}
+                  </div>
+                )}
               </div>
-              {!rest && (
-                <div className="workout-exercises" style={{ paddingTop: 0 }}>
-                  {exercises.map((ex, i) => <PlanExerciseRow key={i} ex={ex} />)}
-                </div>
-              )}
-            </div>
-          ))}
+            )
+          })}
         </div>
       )}
 
