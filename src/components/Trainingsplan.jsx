@@ -94,7 +94,8 @@ const LOG = {
     { datum: '2026-12-20', kg: 20, wdh: '12' },
   ],
   'Hammercurls': [
-    { datum: '2026-12-12', kg: 10, wdh: 'R8/L9 · – · 5/5', hinweis: 'Nächstes Mal 8 kg' },
+    { datum: '2026-12-12', kg: 10, wdh: 'R8/L9 · – · 5/5' },
+    { datum: '2026-12-20', kg: 10, wdh: 'R10/L12' },
   ],
   'Reverse Curls': [
     { datum: '2026-12-12', kg: 5, wdh: '18' },
