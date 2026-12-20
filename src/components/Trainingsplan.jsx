@@ -83,7 +83,7 @@ const LOG = {
   'Lat Pulldown': [
     { datum: '2026-12-12', kg: 45, wdh: '9 · 9 · 9', variante: 'enger Griff' },
     { datum: '2026-12-17', kg: 45, wdh: '11' },
-    { datum: '2026-12-20', kg: 50, variante: 'enger Griff' },
+    { datum: '2026-12-20', kg: 50, wdh: '10', variante: 'enger Griff' },
   ],
   'Kabelrudern': [
     { datum: '2026-12-12', kg: 25, wdh: '10 · 10 · 10', variante: 'enger Griff' },
