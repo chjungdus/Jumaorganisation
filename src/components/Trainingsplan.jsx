@@ -99,6 +99,7 @@ const LOG = {
   ],
   'Reverse Curls': [
     { datum: '2026-12-12', kg: 5, wdh: '18' },
+    { datum: '2026-12-20', kg: 9, wdh: '13' },
   ],
   'Chest Press': [
     { datum: '2026-12-14', kg: 35, wdh: '10' },
