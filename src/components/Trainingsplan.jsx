@@ -87,6 +87,7 @@ const LOG = {
   ],
   'Kabelrudern': [
     { datum: '2026-12-12', kg: 25, wdh: '10 · 10 · 10', variante: 'enger Griff' },
+    { datum: '2026-12-20', kg: 25, wdh: '10', variante: 'enger Griff' },
   ],
   'Reverse Butterfly': [
     { datum: '2026-12-12', kg: 15, wdh: '12 · 12 · 12' },
