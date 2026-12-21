@@ -110,6 +110,9 @@ const LOG = {
   'Butterfly': [
     { datum: '2026-12-14', kg: 35, wdh: '9', hinweis: 'Nächstes Mal 30 kg' },
   ],
+  'Seitheben': [
+    { datum: '2026-12-21', kg: 4, wdh: '15' },
+  ],
   'Bizepscurls': [
     { datum: '2026-12-14', kg: 10 },
   ],
