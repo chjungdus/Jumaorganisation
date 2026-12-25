@@ -113,6 +113,9 @@ const LOG = {
   'Seitheben': [
     { datum: '2026-12-21', kg: 4, wdh: '15' },
   ],
+  'Trizepsdrücken': [
+    { datum: '2026-12-25', kg: 20, wdh: '11', variante: 'Gym Spanien' },
+  ],
   'Bizepscurls': [
     { datum: '2026-12-14', kg: 10 },
   ],
